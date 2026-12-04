@@ -1,82 +1,406 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-02T21:39:41.813Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T01:08:28.893Z",
  "source": "espn",
  "matches": [
   {
-   "competition": "premier-league",
-   "kickoff": "2026-12-03T20:00:00Z",
+   "competition": "ligue-1",
+   "kickoff": "2026-12-04T19:45:00Z",
    "home": {
-    "id": "tottenham-hotspur",
-    "name": "Tottenham Hotspur"
+    "id": "toulouse",
+    "name": "Toulouse"
    },
    "away": {
-    "id": "fulham",
-    "name": "Fulham"
+    "id": "paris-saint-germain",
+    "name": "Paris Saint-Germain"
+   }
+  },
+  {
+   "competition": "bundesliga",
+   "kickoff": "2026-12-04T19:30:00Z",
+   "home": {
+    "id": "bayern-munich",
+    "name": "Bayern Munich"
+   },
+   "away": {
+    "id": "paderborn",
+    "name": "SC Paderborn 07"
+   }
+  },
+  {
+   "competition": "serie-a",
+   "kickoff": "2026-12-04T19:45:00Z",
+   "home": {
+    "id": "bologna",
+    "name": "Bologna"
+   },
+   "away": {
+    "id": "as-roma",
+    "name": "AS Roma"
+   }
+  },
+  {
+   "competition": "la-liga",
+   "kickoff": "2026-12-04T20:00:00Z",
+   "home": {
+    "id": "alaves",
+    "name": "Alavés"
+   },
+   "away": {
+    "id": "espanyol",
+    "name": "Espanyol"
+   }
+  },
+  {
+   "competition": "super-lig",
+   "kickoff": "2026-12-04T17:00:00Z",
+   "home": {
+    "id": "galatasaray",
+    "name": "Galatasaray"
+   },
+   "away": {
+    "id": "rizespor",
+    "name": "Caykur Rizespor"
    }
   }
  ],
  "tomorrow": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "matches": [
    {
-    "competition": "ligue-1",
-    "kickoff": "2026-12-04T19:45:00Z",
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T12:30:00Z",
     "home": {
-     "id": "toulouse",
-     "name": "Toulouse"
+     "id": "chelsea",
+     "name": "Chelsea"
     },
     "away": {
-     "id": "paris-saint-germain",
-     "name": "Paris Saint-Germain"
+     "id": "liverpool",
+     "name": "Liverpool"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T15:00:00Z",
+    "home": {
+     "id": "bournemouth",
+     "name": "AFC Bournemouth"
+    },
+    "away": {
+     "id": "hull-city",
+     "name": "Hull City"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T15:00:00Z",
+    "home": {
+     "id": "aston-villa",
+     "name": "Aston Villa"
+    },
+    "away": {
+     "id": "crystal-palace",
+     "name": "Crystal Palace"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T15:00:00Z",
+    "home": {
+     "id": "leeds-united",
+     "name": "Leeds United"
+    },
+    "away": {
+     "id": "ipswich-town",
+     "name": "Ipswich Town"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T15:00:00Z",
+    "home": {
+     "id": "manchester-united",
+     "name": "Manchester United"
+    },
+    "away": {
+     "id": "coventry-city",
+     "name": "Coventry City"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T17:30:00Z",
+    "home": {
+     "id": "nottingham-forest",
+     "name": "Nottingham Forest"
+    },
+    "away": {
+     "id": "brighton-and-hove-albion",
+     "name": "Brighton & Hove Albion"
+    }
+   },
+   {
+    "competition": "premier-league",
+    "kickoff": "2026-12-05T20:00:00Z",
+    "home": {
+     "id": "brentford",
+     "name": "Brentford"
+    },
+    "away": {
+     "id": "manchester-city",
+     "name": "Manchester City"
+    }
+   },
+   {
+    "competition": "ligue-1",
+    "kickoff": "2026-12-05T16:15:00Z",
+    "home": {
+     "id": "lille",
+     "name": "Lille"
+    },
+    "away": {
+     "id": "auxerre",
+     "name": "AJ Auxerre"
+    }
+   },
+   {
+    "competition": "ligue-1",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home": {
+     "id": "monaco",
+     "name": "AS Monaco"
+    },
+    "away": {
+     "id": "angers",
+     "name": "Angers"
+    }
+   },
+   {
+    "competition": "ligue-1",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home": {
+     "id": "lens",
+     "name": "Lens"
+    },
+    "away": {
+     "id": "le-havre",
+     "name": "Le Havre AC"
+    }
+   },
+   {
+    "competition": "ligue-1",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home": {
+     "id": "paris-fc",
+     "name": "Paris FC"
+    },
+    "away": {
+     "id": "le-mans",
+     "name": "Le Mans"
+    }
+   },
+   {
+    "competition": "ligue-1",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home": {
+     "id": "strasbourg",
+     "name": "Strasbourg"
+    },
+    "away": {
+     "id": "lorient",
+     "name": "Lorient"
     }
    },
    {
     "competition": "bundesliga",
-    "kickoff": "2026-12-04T19:30:00Z",
+    "kickoff": "2026-12-05T14:30:00Z",
     "home": {
-     "id": "bayern-munich",
-     "name": "Bayern Munich"
+     "id": "union-berlin",
+     "name": "1. FC Union Berlin"
     },
     "away": {
-     "id": "paderborn",
-     "name": "SC Paderborn 07"
+     "id": "hamburger-sv",
+     "name": "Hamburg SV"
+    }
+   },
+   {
+    "competition": "bundesliga",
+    "kickoff": "2026-12-05T14:30:00Z",
+    "home": {
+     "id": "bayer-leverkusen",
+     "name": "Bayer Leverkusen"
+    },
+    "away": {
+     "id": "borussia-monchengladbach",
+     "name": "Borussia Mönchengladbach"
+    }
+   },
+   {
+    "competition": "bundesliga",
+    "kickoff": "2026-12-05T14:30:00Z",
+    "home": {
+     "id": "augsburg",
+     "name": "FC Augsburg"
+    },
+    "away": {
+     "id": "koln",
+     "name": "FC Cologne"
+    }
+   },
+   {
+    "competition": "bundesliga",
+    "kickoff": "2026-12-05T14:30:00Z",
+    "home": {
+     "id": "rb-leipzig",
+     "name": "RB Leipzig"
+    },
+    "away": {
+     "id": "mainz",
+     "name": "Mainz"
+    }
+   },
+   {
+    "competition": "bundesliga",
+    "kickoff": "2026-12-05T14:30:00Z",
+    "home": {
+     "id": "freiburg",
+     "name": "SC Freiburg"
+    },
+    "away": {
+     "id": "hoffenheim",
+     "name": "TSG Hoffenheim"
+    }
+   },
+   {
+    "competition": "bundesliga",
+    "kickoff": "2026-12-05T17:30:00Z",
+    "home": {
+     "id": "eintracht-frankfurt",
+     "name": "Eintracht Frankfurt"
+    },
+    "away": {
+     "id": "werder-bremen",
+     "name": "Werder Bremen"
     }
    },
    {
     "competition": "serie-a",
-    "kickoff": "2026-12-04T19:45:00Z",
+    "kickoff": "2026-12-05T14:00:00Z",
     "home": {
-     "id": "bologna",
-     "name": "Bologna"
+     "id": "monza",
+     "name": "Monza"
     },
     "away": {
-     "id": "as-roma",
-     "name": "AS Roma"
+     "id": "como",
+     "name": "Como"
+    }
+   },
+   {
+    "competition": "serie-a",
+    "kickoff": "2026-12-05T17:00:00Z",
+    "home": {
+     "id": "frosinone",
+     "name": "Frosinone"
+    },
+    "away": {
+     "id": "inter-milan",
+     "name": "Internazionale"
+    }
+   },
+   {
+    "competition": "serie-a",
+    "kickoff": "2026-12-05T19:45:00Z",
+    "home": {
+     "id": "napoli",
+     "name": "Napoli"
+    },
+    "away": {
+     "id": "lecce",
+     "name": "Lecce"
     }
    },
    {
     "competition": "la-liga",
-    "kickoff": "2026-12-04T20:00:00Z",
+    "kickoff": "2026-12-05T13:00:00Z",
     "home": {
-     "id": "alaves",
-     "name": "Alavés"
+     "id": "racing-santander",
+     "name": "Racing Santander"
     },
     "away": {
-     "id": "espanyol",
-     "name": "Espanyol"
+     "id": "deportivo-la-coruna",
+     "name": "Deportivo"
+    }
+   },
+   {
+    "competition": "la-liga",
+    "kickoff": "2026-12-05T15:15:00Z",
+    "home": {
+     "id": "rayo-vallecano",
+     "name": "Rayo Vallecano"
+    },
+    "away": {
+     "id": "levante",
+     "name": "Levante"
+    }
+   },
+   {
+    "competition": "la-liga",
+    "kickoff": "2026-12-05T17:30:00Z",
+    "home": {
+     "id": "villarreal",
+     "name": "Villarreal"
+    },
+    "away": {
+     "id": "real-sociedad",
+     "name": "Real Sociedad"
+    }
+   },
+   {
+    "competition": "la-liga",
+    "kickoff": "2026-12-05T20:00:00Z",
+    "home": {
+     "id": "barcelona",
+     "name": "Barcelona"
+    },
+    "away": {
+     "id": "celta-vigo",
+     "name": "Celta Vigo"
     }
    },
    {
     "competition": "super-lig",
-    "kickoff": "2026-12-04T17:00:00Z",
+    "kickoff": "2026-12-05T10:30:00Z",
     "home": {
-     "id": "galatasaray",
-     "name": "Galatasaray"
+     "id": "konyaspor",
+     "name": "Konyaspor"
     },
     "away": {
-     "id": "rizespor",
-     "name": "Caykur Rizespor"
+     "id": "gaziantep",
+     "name": "Gaziantep FK"
+    }
+   },
+   {
+    "competition": "super-lig",
+    "kickoff": "2026-12-05T13:00:00Z",
+    "home": {
+     "id": "amedspor",
+     "name": "Amed SFK"
+    },
+    "away": {
+     "id": "alanyaspor",
+     "name": "Alanyaspor"
+    }
+   },
+   {
+    "competition": "super-lig",
+    "kickoff": "2026-12-05T16:00:00Z",
+    "home": {
+     "id": "basaksehir",
+     "name": "Istanbul Basaksehir"
+    },
+    "away": {
+     "id": "fenerbahce",
+     "name": "Fenerbahce"
     }
    }
   ]

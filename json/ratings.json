@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-02T21:39:41.858Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T01:08:28.952Z",
  "clubs": {
   "paris-saint-germain": 2064,
   "arsenal": 2062,
@@ -240,9 +240,9 @@
   "ararat-armenia": 1242
  },
  "national": {
-  "australia": 1772,
+  "australia": 1773,
   "iran": 1743,
-  "iraq": 1538,
+  "iraq": 1539,
   "japan": 1898,
   "jordan": 1644,
   "qatar": 1455,
@@ -257,7 +257,7 @@
   "ivory-coast": 1719,
   "morocco": 1899,
   "senegal": 1812,
-  "south-africa": 1593,
+  "south-africa": 1592,
   "tunisia": 1488,
   "canada": 1762,
   "curacao": 1484,
