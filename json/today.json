@@ -1,166 +1,238 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T08:21:30.976Z",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T10:58:24.516Z",
  "source": "espn",
  "matches": [
   {
-   "competition": "serie-a",
-   "kickoff": "2026-12-07T17:30:00Z",
+   "competition": "ucl",
+   "kickoff": "2026-12-08T17:45:00Z",
    "home": {
-    "id": "venezia",
-    "name": "Venezia"
+    "id": "viking",
+    "name": "Viking FK"
    },
    "away": {
-    "id": "sassuolo",
-    "name": "Sassuolo"
+    "id": "feyenoord",
+    "name": "Feyenoord Rotterdam"
    }
   },
   {
-   "competition": "serie-a",
-   "kickoff": "2026-12-07T19:45:00Z",
+   "competition": "ucl",
+   "kickoff": "2026-12-08T17:45:00Z",
    "home": {
-    "id": "fiorentina",
-    "name": "Fiorentina"
+    "id": "villarreal",
+    "name": "Villarreal"
    },
    "away": {
-    "id": "cagliari",
-    "name": "Cagliari"
+    "id": "sabah",
+    "name": "Sabah FK"
    }
   },
   {
-   "competition": "la-liga",
-   "kickoff": "2026-12-07T20:00:00Z",
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
    "home": {
-    "id": "sevilla",
-    "name": "Sevilla"
+    "id": "aek-athens",
+    "name": "AEK Athens"
    },
    "away": {
-    "id": "malaga",
-    "name": "Málaga"
+    "id": "galatasaray",
+    "name": "Galatasaray"
    }
   },
   {
-   "competition": "super-lig",
-   "kickoff": "2026-12-07T17:00:00Z",
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
    "home": {
-    "id": "kasimpasa",
-    "name": "Kasimpasa"
+    "id": "as-roma",
+    "name": "AS Roma"
    },
    "away": {
-    "id": "göztepe",
-    "name": "Goztepe"
+    "id": "sporting-lizbon",
+    "name": "Sporting CP"
+   }
+  },
+  {
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "home": {
+    "id": "aston-villa",
+    "name": "Aston Villa"
+   },
+   "away": {
+    "id": "paris-saint-germain",
+    "name": "Paris Saint-Germain"
+   }
+  },
+  {
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "home": {
+    "id": "barcelona",
+    "name": "Barcelona"
+   },
+   "away": {
+    "id": "manchester-city",
+    "name": "Manchester City"
+   }
+  },
+  {
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "home": {
+    "id": "bayern-munich",
+    "name": "Bayern Munich"
+   },
+   "away": {
+    "id": "slavia-prag",
+    "name": "Slavia Prague"
+   }
+  },
+  {
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "home": {
+    "id": "manchester-united",
+    "name": "Manchester United"
+   },
+   "away": {
+    "id": "rb-leipzig",
+    "name": "RB Leipzig"
+   }
+  },
+  {
+   "competition": "ucl",
+   "kickoff": "2026-12-08T20:00:00Z",
+   "home": {
+    "id": "napoli",
+    "name": "Napoli"
+   },
+   "away": {
+    "id": "club-brugge",
+    "name": "Club Brugge"
    }
   }
  ],
  "tomorrow": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "matches": [
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T17:45:00Z",
+    "kickoff": "2026-12-09T17:45:00Z",
     "home": {
-     "id": "viking",
-     "name": "Viking FK"
+     "id": "real-betis",
+     "name": "Real Betis"
     },
     "away": {
-     "id": "feyenoord",
-     "name": "Feyenoord Rotterdam"
+     "id": "como",
+     "name": "Como"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T17:45:00Z",
+    "kickoff": "2026-12-09T17:45:00Z",
     "home": {
-     "id": "villarreal",
-     "name": "Villarreal"
+     "id": "slovan-bratislava",
+     "name": "Slovan Bratislava"
     },
     "away": {
-     "id": "sabah",
-     "name": "Sabah FK"
+     "id": "shaktar-donetsk",
+     "name": "Shakhtar Donetsk"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "aek-athens",
-     "name": "AEK Athens"
+     "id": "arsenal",
+     "name": "Arsenal"
     },
     "away": {
-     "id": "galatasaray",
-     "name": "Galatasaray"
+     "id": "real-madrid",
+     "name": "Real Madrid"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "as-roma",
-     "name": "AS Roma"
+     "id": "borussia-dortmund",
+     "name": "Borussia Dortmund"
     },
     "away": {
-     "id": "sporting-lizbon",
-     "name": "Sporting CP"
+     "id": "inter-milan",
+     "name": "Internazionale"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "aston-villa",
-     "name": "Aston Villa"
+     "id": "lask-linz",
+     "name": "LASK Linz"
     },
     "away": {
-     "id": "paris-saint-germain",
-     "name": "Paris Saint-Germain"
+     "id": "fenerbahce",
+     "name": "Fenerbahce"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "barcelona",
-     "name": "Barcelona"
+     "id": "lens",
+     "name": "Lens"
     },
     "away": {
-     "id": "manchester-city",
-     "name": "Manchester City"
+     "id": "bodo-glimt",
+     "name": "Bodo/Glimt"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "bayern-munich",
-     "name": "Bayern Munich"
+     "id": "liverpool",
+     "name": "Liverpool"
     },
     "away": {
-     "id": "slavia-prag",
-     "name": "Slavia Prague"
+     "id": "porto",
+     "name": "FC Porto"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "manchester-united",
-     "name": "Manchester United"
+     "id": "psv",
+     "name": "PSV Eindhoven"
     },
     "away": {
-     "id": "rb-leipzig",
-     "name": "RB Leipzig"
+     "id": "atletico-madrid",
+     "name": "Atlético Madrid"
     }
    },
    {
     "competition": "ucl",
-    "kickoff": "2026-12-08T20:00:00Z",
+    "kickoff": "2026-12-09T20:00:00Z",
     "home": {
-     "id": "napoli",
-     "name": "Napoli"
+     "id": "stuttgart",
+     "name": "VfB Stuttgart"
     },
     "away": {
-     "id": "club-brugge",
-     "name": "Club Brugge"
+     "id": "lille",
+     "name": "Lille"
+    }
+   },
+   {
+    "competition": "la-liga",
+    "kickoff": "2026-12-09T19:00:00Z",
+    "home": {
+     "id": "rayo-vallecano",
+     "name": "Rayo Vallecano"
+    },
+    "away": {
+     "id": "athletic-bilbao",
+     "name": "Athletic Club"
     }
    }
   ]
