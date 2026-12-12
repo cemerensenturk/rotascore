@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T15:14:02.784Z",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T14:52:07.918Z",
  "clubs": {
   "paris-saint-germain": 2069,
   "barcelona": 2057,
@@ -240,7 +240,7 @@
   "ararat-armenia": 1242
  },
  "national": {
-  "australia": 1772,
+  "australia": 1773,
   "iran": 1743,
   "iraq": 1539,
   "japan": 1898,
@@ -248,7 +248,7 @@
   "qatar": 1455,
   "saudi-arabia": 1642,
   "south-korea": 1723,
-  "uzbekistan": 1646,
+  "uzbekistan": 1645,
   "algeria": 1688,
   "cape-verde": 1521,
   "dr-congo": 1675,
@@ -264,7 +264,7 @@
   "haiti": 1545,
   "mexico": 1842,
   "panama": 1649,
-  "united-states": 1810,
+  "united-states": 1811,
   "argentina": 2158,
   "brazil": 1983,
   "colombia": 1987,
