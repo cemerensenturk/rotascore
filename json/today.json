@@ -1,71 +1,10 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T14:16:32.087Z",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T19:35:46.913Z",
  "source": "espn",
- "matches": [
-  {
-   "competition": "premier-league",
-   "kickoff": "2026-12-14T20:00:00Z",
-   "home": {
-    "id": "hull-city",
-    "name": "Hull City"
-   },
-   "away": {
-    "id": "tottenham-hotspur",
-    "name": "Tottenham Hotspur"
-   }
-  },
-  {
-   "competition": "serie-a",
-   "kickoff": "2026-12-14T17:30:00Z",
-   "home": {
-    "id": "atalanta",
-    "name": "Atalanta"
-   },
-   "away": {
-    "id": "genoa",
-    "name": "Genoa"
-   }
-  },
-  {
-   "competition": "serie-a",
-   "kickoff": "2026-12-14T19:45:00Z",
-   "home": {
-    "id": "juventus",
-    "name": "Juventus"
-   },
-   "away": {
-    "id": "monza",
-    "name": "Monza"
-   }
-  },
-  {
-   "competition": "la-liga",
-   "kickoff": "2026-12-14T20:00:00Z",
-   "home": {
-    "id": "espanyol",
-    "name": "Espanyol"
-   },
-   "away": {
-    "id": "celta-vigo",
-    "name": "Celta Vigo"
-   }
-  },
-  {
-   "competition": "super-lig",
-   "kickoff": "2026-12-14T17:00:00Z",
-   "home": {
-    "id": "gaziantep",
-    "name": "Gaziantep FK"
-   },
-   "away": {
-    "id": "besiktas",
-    "name": "Besiktas"
-   }
-  }
- ],
+ "matches": [],
  "tomorrow": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "matches": []
  }
 }
