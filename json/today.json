@@ -1,10 +1,227 @@
 {
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T19:35:46.913Z",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T11:46:02.910Z",
  "source": "espn",
  "matches": [],
  "tomorrow": {
-  "date": "2026-12-16",
-  "matches": []
+  "date": "2026-12-17",
+  "matches": [
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "ajax",
+     "name": "Ajax Amsterdam"
+    },
+    "away": {
+     "id": "getafe",
+     "name": "Getafe"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "monaco",
+     "name": "AS Monaco"
+    },
+    "away": {
+     "id": "lincoln-red-imps",
+     "name": "Lincoln Red Imps"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "atalanta",
+     "name": "Atalanta"
+    },
+    "away": {
+     "id": "mjallby",
+     "name": "Mjällby AIF"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "fk-borac-banja-luka",
+     "name": "Borac Banja Luka"
+    },
+    "away": {
+     "id": "riga-fc",
+     "name": "Riga FC"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "braga",
+     "name": "Braga"
+    },
+    "away": {
+     "id": "egnatia",
+     "name": "Egnatia"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "cska-sofia",
+     "name": "CSKA Sofia"
+    },
+    "away": {
+     "id": "thun",
+     "name": "FC Thun"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "lugano",
+     "name": "FC Lugano"
+    },
+    "away": {
+     "id": "sint-truiden",
+     "name": "Sint-Truidense"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "midtjylland",
+     "name": "FC Midtjylland"
+    },
+    "away": {
+     "id": "hajduk-split",
+     "name": "Hajduk Split"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "nordsjaelland",
+     "name": "FC Nordsjælland"
+    },
+    "away": {
+     "id": "kups",
+     "name": "KuPS Kuopio"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "twente",
+     "name": "FC Twente"
+    },
+    "away": {
+     "id": "kairat",
+     "name": "Kairat Almaty"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "inter-escaldes",
+     "name": "Inter D'Escaldes"
+    },
+    "away": {
+     "id": "agf",
+     "name": "AGF"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "jablonec",
+     "name": "Jablonec"
+    },
+    "away": {
+     "id": "iberia-1999",
+     "name": "Iberia 1999"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "gent",
+     "name": "KAA Gent"
+    },
+    "away": {
+     "id": "brann",
+     "name": "SK Brann"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "kauno-zalgiris",
+     "name": "Kauno Zalgiris"
+    },
+    "away": {
+     "id": "freiburg",
+     "name": "SC Freiburg"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "pafos",
+     "name": "Pafos"
+    },
+    "away": {
+     "id": "hearts",
+     "name": "Heart of Midlothian"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "panathinaikos",
+     "name": "Panathinaikos"
+    },
+    "away": {
+     "id": "brighton-and-hove-albion",
+     "name": "Brighton & Hove Albion"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "crvena-zvezda",
+     "name": "Red Star Belgrade"
+    },
+    "away": {
+     "id": "trabzonspor",
+     "name": "Trabzonspor"
+    }
+   },
+   {
+    "competition": "uecl",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": {
+     "id": "universitatea-craiova",
+     "name": "Universitatea Craiova"
+    },
+    "away": {
+     "id": "kopenhag",
+     "name": "F.C. København"
+    }
+   }
+  ]
  }
 }
